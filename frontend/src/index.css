@@ -1,0 +1,12 @@
+* {
+    margin: 0;
+    padding: 0;
+  }
+  
+  :root {
+    --blue: #1875b3;
+    --white: #eff0ff;
+    --blue-hover: #1875b391;
+    --white-hover: #eff0ff7c;
+  }
+  
